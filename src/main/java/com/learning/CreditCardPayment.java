@@ -1,0 +1,13 @@
+package com.learning;
+
+public class CreditCardPayment extends Payment {
+
+    public CreditCardPayment(double amount) {
+        super(amount);
+    }
+
+    @Override
+    public void processPayment() {
+        System.out.println("Processing Credit Card Payment");
+    }
+}
