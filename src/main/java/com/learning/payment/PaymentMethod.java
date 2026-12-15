@@ -1,7 +1,9 @@
 package com.learning.payment;
 
+import java.math.BigDecimal;
+
 public interface PaymentMethod {
 
-    void processPayment(double amount);
+    void processPayment(BigDecimal amount);
 
 }
