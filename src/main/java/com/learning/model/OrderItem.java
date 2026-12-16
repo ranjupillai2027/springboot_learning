@@ -1,5 +1,7 @@
 package com.learning.model;
 
+import com.learning.exception.InvalidOrderException;
+
 import java.math.BigDecimal;
 import java.util.Objects;
 
@@ -11,11 +13,11 @@ public final class OrderItem {
 
     public OrderItem(Product product, int quantity) {
         if (product == null) {
-            throw new IllegalArgumentException("Product is required");
+            throw new InvalidOrderException("Product is required");
         }
 
         if (quantity <= 0) {
-            throw new IllegalArgumentException("Product Quantity must be positive");
+            throw new InvalidOrderException("Product Quantity must be positive");
         }
 
         this.productId = product.getProductId();
